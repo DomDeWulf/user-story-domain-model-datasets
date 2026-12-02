@@ -9,7 +9,7 @@ Curated thesis dataset from **“Leveraging machines to derive domain models fro
 ## Structure
 
 ```text
-1_user_stories/                    # Nine project text files, UTF-8
+1_user_stories/                    # 20 project text files, UTF-8 (nine original, eleven added)
 2_gold_standard_domain_models/     # Nine Mermaid class diagrams (.mmd), revised gold standard
 3_visualizations/                  # Rendered SVG diagrams and visual gallery
 scripts/render_models.py           # Regenerate or validate the diagrams
@@ -20,6 +20,8 @@ README.md
 ```
 
 Projects: Camperplus, Fish & Chips, Grocery, Planningpoker, Recycling, School, Sports, Supermarket, and Ticket. Matching filenames pair stories with models (for example, `school.txt` and `school.mmd`).
+
+**Additional user stories (addition):** eleven further projects, so far without gold domain models: `archivesspace`, `badcamp`, `datahub`, `football`, `hospital`, `loudoun`, `mis`, `neurohub`, `rdadmp`, `scrumalliance`, and `unibath`. They are not part of the dataset by Bragilovski et al. They come from three other public collections of the same research group (CC BY 4.0): [Dalpiaz (2018)](https://zenodo.org/records/13880060), [Dalpiaz, Sturm, Gieske (2020)](https://doi.org/10.5281/zenodo.4121935), and [Bragilovski, Dalpiaz, Sturm (2022)](https://doi.org/10.5281/zenodo.5905846). [docs/additional-user-stories.md](docs/additional-user-stories.md) gives the source and original identifier of each project, how the files were prepared, and why these projects were chosen.
 
 ## Preparation
 
