@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
     paths:
-      - '2_gold_standard_domain_models/*.mmd'
+      - 'projects/*/*.mmd'
       - 'scripts/render_models.py'
       - '.github/workflows/render-models.yml'
   workflow_dispatch:
@@ -33,7 +33,7 @@ jobs:
 
       - name: Commit updated SVG diagrams
         run: |
-          git add -- '3_visualizations/*.svg'
+          git add -- 'projects/*/*.svg'
           if git diff --cached --quiet; then
             echo "No SVG changes to commit."
             exit 0

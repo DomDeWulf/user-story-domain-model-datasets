@@ -1,27 +1,73 @@
-# Bragilovski2025 — domain-model dataset
+# User story and domain model datasets
 
-Curated thesis dataset from **“Leveraging machines to derive domain models from user stories”** (Bragilovski et al., 2025).
+Curated thesis dataset of 20 user story projects. Nine come from **“Leveraging machines to derive domain models from user stories”** (Bragilovski et al., 2025) and have user stories and gold standard domain models. Eleven were added from other public collections and so far have only user stories.
+
+The main source, Bragilovski et al. (2025):
 
 - **Original dataset repository:** [Zenodo — authors’ research appendix](https://doi.org/10.5281/zenodo.15223349), published 15 April 2025 (`REJ-main.zip`).
 - **Paper:** [Requirements Engineering](https://doi.org/10.1007/s00766-025-00442-9).
 - **Dataset license:** [CC BY 4.0](LICENSE), as stated in the Zenodo record.
 
+## Projects
+
+The repository contains 20 projects from two origins, in two different states:
+
+| Origin | Projects | User stories | Gold standard domain model |
+|---|---:|:---:|:---:|
+| [Bragilovski et al. (2025)](https://doi.org/10.5281/zenodo.15223349) | 9 | Yes | Yes |
+| Additional projects from three other collections | 11 | Yes | Not yet |
+
+Each project folder has a README with a description, the source links and, where a model exists, its diagram.
+
+### Bragilovski et al. (2025): user stories and gold standard models
+
+The models are Mermaid versions of a revised gold standard; see [Preparation](#preparation).
+
+| Project | Domain | Stories | Domain model |
+|---|---|---:|---|
+| [Camperplus](projects/camperplus/README.md) | Children's camp management | 55 | [Mermaid](projects/camperplus/camperplus.mmd) · [SVG](projects/camperplus/camperplus.svg) |
+| [Fish & Chips](projects/fish_chips/README.md) | Restaurant ordering system | 50 | [Mermaid](projects/fish_chips/fish_chips.mmd) · [SVG](projects/fish_chips/fish_chips.svg) |
+| [Grocery](projects/grocery/README.md) | Staff management for a grocery business | 49 | [Mermaid](projects/grocery/grocery.mmd) · [SVG](projects/grocery/grocery.svg) |
+| [Planningpoker](projects/planningpoker/README.md) | Collaborative estimation website | 53 | [Mermaid](projects/planningpoker/planningpoker.mmd) · [SVG](projects/planningpoker/planningpoker.svg) |
+| [Recycling](projects/recycling/README.md) | Finding recycling facilities | 51 | [Mermaid](projects/recycling/recycling.mmd) · [SVG](projects/recycling/recycling.svg) |
+| [School](projects/school/README.md) | Learning management system | 61 | [Mermaid](projects/school/school.mmd) · [SVG](projects/school/school.svg) |
+| [Sports](projects/sports/README.md) | Gym membership and lesson booking | 63 | [Mermaid](projects/sports/sports.mmd) · [SVG](projects/sports/sports.svg) |
+| [Supermarket](projects/supermarket/README.md) | Supermarket shopping app | 51 | [Mermaid](projects/supermarket/supermarket.mmd) · [SVG](projects/supermarket/supermarket.svg) |
+| [Ticket](projects/ticket/README.md) | Event ticket sales and resale | 54 | [Mermaid](projects/ticket/ticket.mmd) · [SVG](projects/ticket/ticket.svg) |
+
+### Additional projects: user stories only
+
+These projects are not part of the dataset by Bragilovski et al. (2025). They come from three other public collections of the same research group (CC BY 4.0): [Dalpiaz (2018)](https://zenodo.org/records/13880060), [Dalpiaz, Sturm, Gieske (2020)](https://doi.org/10.5281/zenodo.4121935), and [Bragilovski, Dalpiaz, Sturm (2022)](https://doi.org/10.5281/zenodo.5905846). [docs/additional-user-stories.md](docs/additional-user-stories.md) gives the original identifier of each project, how the files were prepared, and why these projects were chosen.
+
+| Project | Domain | Stories | Source |
+|---|---|---:|---|
+| [ArchivesSpace](projects/archivesspace/README.md) | Archives management (ArchivesSpace) | 56 | [Dalpiaz (2018)](https://zenodo.org/records/13880060) |
+| [BADCamp](projects/badcamp/README.md) | Website of a Drupal conference with trainings | 69 | [Dalpiaz (2018)](https://zenodo.org/records/13880060) |
+| [Data Hub](projects/datahub/README.md) | Platform for publishing and using data packages | 22 | [Bragilovski et al. (2022)](https://doi.org/10.5281/zenodo.5905846) |
+| [Football](projects/football/README.md) | International football association portal | 42 | [Dalpiaz et al. (2020)](https://doi.org/10.5281/zenodo.4121935) |
+| [Hospital](projects/hospital/README.md) | Hospital management system | 34 | [Dalpiaz et al. (2020)](https://doi.org/10.5281/zenodo.4121935) |
+| [Loudoun](projects/loudoun/README.md) | Land management system of Loudoun County, Virginia (LandMARC) | 58 | [Dalpiaz (2018)](https://zenodo.org/records/13880060) |
+| [MIS](projects/mis/README.md) | Repository for researchers and archivists | 66 | [Dalpiaz (2018)](https://zenodo.org/records/13880060) |
+| [NeuroHub](projects/neurohub/README.md) | Neuroscience data management and collaboration platform | 102 | [Dalpiaz (2018)](https://zenodo.org/records/13880060) |
+| [RDA DMP](projects/rdadmp/README.md) | Data management plans (Research Data Alliance) | 83 | [Dalpiaz (2018)](https://zenodo.org/records/13880060) |
+| [Scrum Alliance](projects/scrumalliance/README.md) | Website of the Scrum Alliance | 97 | [Dalpiaz (2018)](https://zenodo.org/records/13880060) |
+| [University of Bath](projects/unibath/README.md) | Research data repository of the University of Bath | 53 | [Dalpiaz (2018)](https://zenodo.org/records/13880060) |
+
 ## Structure
 
 ```text
-1_user_stories/                    # 20 project text files, UTF-8 (nine original, eleven added)
-2_gold_standard_domain_models/     # Nine Mermaid class diagrams (.mmd), revised gold standard
-3_visualizations/                  # Rendered SVG diagrams and visual gallery
+projects/<project>/                # One folder per project (20 projects)
+    README.md                      # Description, source links, and diagram
+    <project>.txt                  # User stories, UTF-8
+    <project>.mmd                  # Mermaid class diagram, revised gold standard (nine projects)
+    <project>.svg                  # Rendered diagram (nine projects)
+docs/                              # Model assumptions and sources of the added projects
 scripts/render_models.py           # Regenerate or validate the diagrams
 scripts/LICENSE                    # MIT license for scripts
-CITATION.cff                      # Original paper as the preferred citation
-LICENSE                           # CC BY 4.0 legal text
+CITATION.cff                       # Original paper as the preferred citation
+LICENSE                            # CC BY 4.0 legal text
 README.md
 ```
-
-Projects: Camperplus, Fish & Chips, Grocery, Planningpoker, Recycling, School, Sports, Supermarket, and Ticket. Matching filenames pair stories with models (for example, `school.txt` and `school.mmd`).
-
-**Additional user stories (addition):** eleven further projects, so far without gold domain models: `archivesspace`, `badcamp`, `datahub`, `football`, `hospital`, `loudoun`, `mis`, `neurohub`, `rdadmp`, `scrumalliance`, and `unibath`. They are not part of the dataset by Bragilovski et al. They come from three other public collections of the same research group (CC BY 4.0): [Dalpiaz (2018)](https://zenodo.org/records/13880060), [Dalpiaz, Sturm, Gieske (2020)](https://doi.org/10.5281/zenodo.4121935), and [Bragilovski, Dalpiaz, Sturm (2022)](https://doi.org/10.5281/zenodo.5905846). [docs/additional-user-stories.md](docs/additional-user-stories.md) gives the source and original identifier of each project, how the files were prepared, and why these projects were chosen.
 
 ## Preparation
 
@@ -37,7 +83,7 @@ Open `.mmd` files in a Mermaid-compatible viewer, or paste their contents into a
 
 ## Visual representations
 
-[View all nine domain-model diagrams](3_visualizations/README.md). The SVG files can also be opened directly in a browser and enlarged without losing quality. The gallery uses local images and works offline.
+Each project's README shows its diagram; the [project table](#projects) links to all of them. Click a diagram to open its SVG and zoom in. Optional classes are marked `«optional»` and optional associations are drawn as dashed lines. The `%%` comments with the association wording and assumptions are visible only in the Mermaid source.
 
 After changing a Mermaid file, regenerate the SVGs with `python3 scripts/render_models.py` (Python 3, curl, and internet access required). This sends the public dataset diagrams to [Kroki's Mermaid renderer](https://kroki.io/); use `--endpoint URL` for a self-hosted Kroki instance. Renderer updates may change the layout. Run `python3 scripts/render_models.py --check` to check SVG node and association counts (solid and dashed) against the sources without network access.
 

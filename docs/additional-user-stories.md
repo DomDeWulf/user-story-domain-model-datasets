@@ -1,7 +1,7 @@
 # Additional user stories (addition, not part of Bragilovski et al. 2025)
 
 Eleven further projects extend the nine original ones to 20. They come with **only their user stories**
-(`1_user_stories/<project>.txt`). There are no gold domain models for them in this repository yet.
+(`projects/<project>/<project>.txt`). There are no gold domain models for them in this repository yet.
 
 The project names have no group or backlog numbers. The table gives the original identifier of each project.
 

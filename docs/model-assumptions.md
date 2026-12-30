@@ -28,9 +28,9 @@ Blue text with a green fill means an element that was added as optional. Element
 | Project | Workbook term → class label | Assumption and evidence |
 |---|---|---|
 | Planningpoker | `estim` → `estimate` (G4, second term of G7) and `estimators` (G6, first term of G7) | The stem fits both classes. The reading of the previous models is kept: estimate–item, game–estimators, estimators–estimate. |
-| Recycling | `recyclable wast` → `waste type` (I6) | `recyclable waste` is no longer in the class list, while `waste type` is new. The stories speak of "types of recyclable waste" ([recycling.txt line 6](../1_user_stories/recycling.txt)). |
+| Recycling | `recyclable wast` → `waste type` (I6) | `recyclable waste` is no longer in the class list, while `waste type` is new. The stories speak of "types of recyclable waste" ([recycling.txt line 6](../projects/recycling/recycling.txt)). |
 | Recycling | `event` → `safe disposal events` (I10) | The only event class in the list. Omitted qualifier and singular/plural. |
-| Sports | `membership` → `family membership` (M6, M7) | The only membership class in the list. The stories refer to a Family Membership ([sports.txt lines 12–14](../1_user_stories/sports.txt)). |
+| Sports | `membership` → `family membership` (M6, M7) | The only membership class in the list. The stories refer to a Family Membership ([sports.txt lines 12–14](../projects/sports/sports.txt)). |
 | Sports | `book` → `booking` (M11–M14) | Verb-like endpoint read as the booking concept, unchanged from the previous models. |
 | Supermarket | `discount` → `personal discount` (O18) | The only discount class in the list. Omitted qualifier. |
 | Supermarket | `prodcut` → `products` (O18) | Spelling error and singular/plural. |
