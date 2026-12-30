@@ -34,6 +34,7 @@ All three sources are licensed CC BY 4.0.
   `planningpoker` also come from this collection (`g04`, `g12`, `g13`).
 
 ## Preparation
+- **Story IDs:** every story starts with an added ID (`US01: `, `US02: `, …). The statements below describe the text without these IDs.
 - **Backlogs from Dalpiaz (2018):** copied verbatim from the Zenodo files, after checking them against the published SHA-256
   hashes. Only the encoding and line endings were standardized to UTF-8 without a BOM and LF (`unibath` was decoded from
   Windows-1252; the others were UTF-8). Wording, order and spelling are unchanged, including a "ﬀ" ligature in `scrumalliance`

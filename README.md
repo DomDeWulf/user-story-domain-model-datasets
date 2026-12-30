@@ -58,7 +58,7 @@ These projects are not part of the dataset by Bragilovski et al. (2025). They co
 ```text
 projects/<project>/                # One folder per project (20 projects)
     README.md                      # Description, source links, and diagram
-    <project>.txt                  # User stories, UTF-8
+    <project>.txt                  # User stories with IDs (US01, US02, ...), UTF-8
     <project>.mmd                  # Mermaid class diagram, revised gold standard (nine projects)
     <project>.svg                  # Rendered diagram (nine projects)
 docs/                              # Model assumptions and sources of the added projects
@@ -73,7 +73,9 @@ README.md
 
 The `original_data/` directory has been removed from this repository. The original appendix files, including the Excel gold-standard workbooks, are available in `REJ-main.zip` from the linked Zenodo repository.
 
-The curated story files preserve wording, order, and blank lines. Only encoding and line endings were standardized to UTF-8 without a BOM and LF. Planningpoker was decoded from Windows-1252; the other source files were UTF-8.
+Every user story starts with an added ID (`US01: `, `US02: `, …), numbered per project in file order. The IDs are not part of the original data. In `mis`, US35 and US48 are intentionally unused: these two lines are a heading and the rest of a wrapped story.
+
+Apart from the IDs, the curated story files preserve wording, order, and blank lines. Only encoding and line endings were standardized to UTF-8 without a BOM and LF. Planningpoker was decoded from Windows-1252; the other source files were UTF-8.
 
 The Mermaid files are built from a revised gold standard, `Gold&Silver Standard.xlsx`, which replaces the two original gold-standard workbooks as the source of the models. Its class sheet, association sheet, and non-punish list are combined per project. Class labels and capitalization are preserved exactly. The association sheet stores endpoints as truncated word stems (for example, `('employe', 'schedul')`); each is mapped to the class label it abbreviates, and singular/plural forms are treated as interchangeable. Every association has `%%` comments giving its name in class terms, the workbook wording and cell, any mapping assumptions, and its status. Comments are visible in the Mermaid source, not the rendered SVG. An undirected line represents each association row; no relationship names, multiplicities, inheritance, attributes, or methods are inferred. Classes without associations remain present.
 
