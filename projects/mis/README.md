@@ -11,7 +11,7 @@ A digital repository for researchers and archivists, probably from a project of 
 
 ## Files
 
-- [User stories](mis.txt) (66 stories; US35 and US48 are unused because these lines are a heading and the rest of a wrapped story)
+- [User stories](mis.txt) (66 stories)
 
 ## Domain model
 

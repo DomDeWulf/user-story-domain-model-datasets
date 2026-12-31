@@ -3,9 +3,8 @@ US02: As an Application Administrator, I want to be able to reset a User's passw
 US03: As a user, I want backend changes for managing enum lists.
 US04: As an Archivist, I want to import EAD files that were exported by Archon.
 US05: As an Archivist, I want to assign a component unique identifier to a Resource Component.
-US06: As a User, I want to authenticate using LDAP.
-US07: As a migration specialist, I want to store the AT or Archon source record ids in each ASpace record
-to support data migration integrity testing.
+US06: As a User , I want to authenticate using LDAP.
+US07: As a migration specialist, I want to store the AT or Archon source record ids in each ASpace record to support data migration integrity testing.
 US08: As an Archivist, I want to associate a standard identifier string with a Subject heading.
 US09: As an Archivist, I want to be able to understand that an error occurred during import and why it might have occurred.
 US10: As an Archivist, I want to import Accessions data in CSV.
@@ -19,7 +18,7 @@ US17: As a user, I want backend changes for bulk updating one enum value to anot
 US18: As an Archivist, I want to export agent records as EAC-CPF.
 US19: As an Archivist, I want to import only Agent and Subject information from MARCXML records.
 US20: As an Application Administrator, I want to assign Users to an Advanced Data Entry and ensure that the appropriate permissions are enforced.
-US21: As an Application Administrator, I want to be able to configure the help center URL and topic mappings.
+US21: As an Application Administrator , I want to be able to configure the help center URL and topic mappings.
 US22: As a user, I want to add additional properties for repositories.
 US23: As an Archivist, I want to add Notes to other record types.
 US24: As an Administrator, I want to create a new User account for someone else.
