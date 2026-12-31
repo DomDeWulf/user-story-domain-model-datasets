@@ -18,4 +18,4 @@ A system for the gym Daily Sports. Customers manage their membership and book le
 
 [![Sports domain model](sports.svg)](sports.svg)
 
-Classes marked `«optional»` and dashed associations are optional; everything else is required. See the [model assumptions](../../docs/model-assumptions.md).
+Classes marked `«optional»` and dashed associations are optional; everything else is required.

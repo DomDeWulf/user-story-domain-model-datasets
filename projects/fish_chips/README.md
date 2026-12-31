@@ -18,4 +18,4 @@ An ordering system for a fish and chips restaurant. Cashiers take orders, includ
 
 [![Fish & Chips domain model](fish_chips.svg)](fish_chips.svg)
 
-Classes marked `«optional»` and dashed associations are optional; everything else is required. See the [model assumptions](../../docs/model-assumptions.md).
+Classes marked `«optional»` and dashed associations are optional; everything else is required.

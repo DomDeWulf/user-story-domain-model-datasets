@@ -20,4 +20,4 @@ A web application for finding recycling and waste disposal facilities on a map. 
 
 [![Recycling domain model](recycling.svg)](recycling.svg)
 
-Classes marked `«optional»` and dashed associations are optional; everything else is required. See the [model assumptions](../../docs/model-assumptions.md).
+Classes marked `«optional»` and dashed associations are optional; everything else is required.

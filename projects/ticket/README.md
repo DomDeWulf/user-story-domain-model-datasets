@@ -18,4 +18,4 @@ A platform for buying and reselling event tickets. Visitors search for events an
 
 [![Ticket domain model](ticket.svg)](ticket.svg)
 
-Classes marked `«optional»` and dashed associations are optional; everything else is required. See the [model assumptions](../../docs/model-assumptions.md).
+Classes marked `«optional»` and dashed associations are optional; everything else is required.

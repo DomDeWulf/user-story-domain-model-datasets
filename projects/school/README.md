@@ -18,4 +18,4 @@ A learning management system for a school. Teachers create digital learning modu
 
 [![School domain model](school.svg)](school.svg)
 
-Classes marked `«optional»` and dashed associations are optional; everything else is required. See the [model assumptions](../../docs/model-assumptions.md).
+Classes marked `«optional»` and dashed associations are optional; everything else is required.

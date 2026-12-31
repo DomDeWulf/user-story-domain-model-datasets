@@ -18,4 +18,4 @@ A supermarket app. Customers search for products, check stock, use recipes and d
 
 [![Supermarket domain model](supermarket.svg)](supermarket.svg)
 
-Classes marked `«optional»` and dashed associations are optional; everything else is required. See the [model assumptions](../../docs/model-assumptions.md).
+Classes marked `«optional»` and dashed associations are optional; everything else is required.

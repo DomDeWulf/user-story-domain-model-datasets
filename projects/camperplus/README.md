@@ -20,4 +20,4 @@ Camper+ supports children's camps. Administrators manage campers, groups, forms 
 
 [![Camperplus domain model](camperplus.svg)](camperplus.svg)
 
-Classes marked `«optional»` and dashed associations are optional; everything else is required. See the [model assumptions](../../docs/model-assumptions.md).
+Classes marked `«optional»` and dashed associations are optional; everything else is required.

@@ -18,4 +18,4 @@ A staff management system for a grocery business. Employees and managers handle 
 
 [![Grocery domain model](grocery.svg)](grocery.svg)
 
-Classes marked `«optional»` and dashed associations are optional; everything else is required. See the [model assumptions](../../docs/model-assumptions.md).
+Classes marked `«optional»` and dashed associations are optional; everything else is required.

@@ -20,4 +20,4 @@ The first version of the Planning Poker website, where distributed teams estimat
 
 [![Planningpoker domain model](planningpoker.svg)](planningpoker.svg)
 
-Classes marked `«optional»` and dashed associations are optional; everything else is required. See the [model assumptions](../../docs/model-assumptions.md).
+Classes marked `«optional»` and dashed associations are optional; everything else is required.
