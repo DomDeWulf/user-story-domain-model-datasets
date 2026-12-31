@@ -47,11 +47,13 @@ projects/<project>/
     <project>.txt    # User stories with IDs (US01, US02, ...)
     <project>.mmd    # Domain model as Mermaid class diagram (nine projects)
     <project>.svg    # Rendered diagram (nine projects)
-docs/                # Rules for extracting class candidates
+    <project>.xlsx   # Annotation workbook (so far only archivesspace)
+docs/                # How the domain models are annotated
 scripts/             # Script to render and check the diagrams
 ```
 
-See the [class candidate rules](docs/class-candidate-rules.md) for how class candidates are extracted from the user stories.
+- [Annotation process](docs/annotation-process.md): how three experts derive classes, associations and attributes and agree on them
+- [Class candidate rules](docs/class-candidate-rules.md): how class candidates are extracted from the user stories
 
 ## Changes to the original data
 

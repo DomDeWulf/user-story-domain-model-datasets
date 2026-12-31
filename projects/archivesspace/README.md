@@ -12,6 +12,7 @@ ArchivesSpace is an open-source web application for managing archives. Archivist
 ## Files
 
 - [User stories](archivesspace.txt) (56 stories)
+- [Annotation workbook](archivesspace.xlsx), see the [annotation process](../../docs/annotation-process.md)
 
 ## Domain model
 
