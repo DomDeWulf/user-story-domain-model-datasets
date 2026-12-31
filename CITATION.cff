@@ -4,7 +4,7 @@ message: >-
   The source research appendix is listed under references; repository
   preparation and transformations are documented in README.md.
 type: dataset
-title: "Bragilovski2025 — domain-model dataset (curated)"
+title: "User story and domain model datasets (curated)"
 authors:
   - family-names: Bragilovski
     given-names: Maxim

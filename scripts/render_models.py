@@ -16,13 +16,13 @@ def main():
                         help='Validate existing SVG files without network access')
     args = parser.parse_args()
     root = Path(__file__).resolve().parents[1]
-    sources = sorted((root / '2_gold_standard_domain_models').glob('*.mmd'))
+    sources = sorted((root / 'projects').glob('*/*.mmd'))
     if not sources:
         parser.error('No Mermaid files found')
     rendered = []
     for source in sources:
         if args.check:
-            data = (root / '3_visualizations' / f'{source.stem}.svg').read_bytes()
+            data = source.with_suffix('.svg').read_bytes()
         else:
             response = subprocess.run(
                 ['curl', '-L', '--fail', '--silent', '--show-error', '--retry', '2', '--max-time', '60',
@@ -50,19 +50,16 @@ def main():
             raise ValueError(f'{source.name}: rendered node/edge count differs: '
                              f'{actual_nodes}/{actual_edges} vs '
                              f'{expected_nodes}/{expected_edges}')
-        rendered.append((source.stem, data))
+        rendered.append((source.with_suffix('.svg'), data))
         print(f'{source.name}: {actual_nodes} nodes, {actual_edges} associations', flush=True)
     if args.check:
         print(f'Validated {len(rendered)} SVG diagrams')
         return
-    output = root / '3_visualizations'
-    output.mkdir(exist_ok=True)
-    for stem, data in rendered:
-        destination = output / f'{stem}.svg'
+    for destination, data in rendered:
         temporary = destination.with_suffix('.svg.tmp')
         temporary.write_bytes(data)
         temporary.replace(destination)
-    print(f'Saved {len(rendered)} SVG diagrams in {output}')
+    print(f'Saved {len(rendered)} SVG diagrams next to their Mermaid sources')
 
 
 if __name__ == '__main__':
